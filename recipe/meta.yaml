@@ -1,6 +1,6 @@
 {% set name = "igrafx-mining-sdk" %}
 {% set version = "2.38.1" %}
-{% set python_min = "3.10" %}
+{% set python_min = "3.11" %}
 
 
 package:
@@ -18,20 +18,22 @@ build:
 
 requirements:
   host:
-    - pip =24.0.0
+    - pip
     - python {{ python_min }}
     - poetry-core
   run:
     - python >={{ python_min }}
-    - requests >=2.30.0,<2.32.0
-    - pydruid >=0.6.5,<0.6.7
-    - pandas >=2.0.0,<=2.2.1
-    - SQLAlchemy >=2.0.29,<2.0.30
-    - networkx >=3.0.0,<3.3.0
-    - numpy >=1.25.0
+    - jaydebeapi >=1.2.3,<2.0.0
+    - jpype1 ==1.5.0
+    - networkx >=3.3.0,<3.6.1
+    - numpy >=1.25.0,<3.0.0
+    - pandas >=2.0.3,<4.0.0
+    - pydruid ==0.6.9
+    - python-dotenv ==1.2.2
+    - requests ==2.32.5
+    - sqlalchemy ==2.0.48
     - toml ==0.10.2
-    - urllib3 >=2.2.1,<2.2.2
-    - python-dotenv ==1.0.1
+    - urllib3 >=2.5.0,<3.0.0
 
 test:
   source_files:
@@ -44,9 +46,10 @@ test:
     - pytest ./tests/test_01_column_mapping.py
     - pip check
   requires:
-    - pip =24.0.0
     - python {{ python_min }}
     - pytest
+    - pip ==26.0.1
+    - setuptools ==82.0.1
 
 about:
   home: https://github.com/igrafx/mining-python-sdk
