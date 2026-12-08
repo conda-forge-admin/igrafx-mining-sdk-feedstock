@@ -4,3 +4,12 @@ github:
 conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
+bot:
+  # Comment on each autotick-bot version PR with the requirements Grayskull
+  # derives from the PyPI release, so drift between run: and the package's real
+  # metadata is visible at review time. Hint only: the bot does not edit the
+  # recipe. update-grayskull is deliberately NOT used yet, because the wheel
+  # still declares pip and setuptools as runtime requirements, and writing them
+  # back into run: would undo the fix merged in PR #9. Revisit once they are
+  # removed from the project's runtime dependencies.
+  inspection: hint-grayskull
