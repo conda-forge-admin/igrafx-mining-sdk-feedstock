@@ -194,6 +194,3 @@ Feedstock Maintainers
 * [@Dourouve](https://github.com/Dourouve/)
 * [@fabricebaranski](https://github.com/fabricebaranski/)
 
-
-<!-- dummy commit to enable rerendering -->
-
